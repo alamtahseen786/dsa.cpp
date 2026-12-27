@@ -16,7 +16,7 @@ int main(){
 
     int arr[n];
 
-    cout<<"enter the elements of the array: ";
+    cout << "Enter exactly " << n-1 << " elements: ";
    
     for(int i=0;i<n-1;i++){
         cin>> arr[i];
